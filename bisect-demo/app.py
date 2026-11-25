@@ -4,4 +4,13 @@ def login(username, password):
     return False
 
 
+def logout():
+    return "User logged out"
+
+
 print(login("admin", "1234"))
+
+
+
+
+
